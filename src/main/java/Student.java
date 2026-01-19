@@ -2,23 +2,27 @@ public class Student {
 
   private String Name;
   private int Age;
-
-  public Student(String name, int age) {
-    Name = name;
-    Age = age;
+  private String Urodzenie;
+  
+  public Student(String name, int age, String urodzenie) 
+  {
+    this.Name = name;
+    this.Age = age;
+    this.Urodzenie = urodzenie;
   }
 
   public String GetName() {return Name;}
   public int GetAge() {return Age;}
+  public String GetUrodzenie() {return Urodzenie;}
 
   public String ToString() {
-    return Name + " " + Integer.toString(Age);
+    return Name + " " + Age + " " + Urodzenie;
   }
 
   public static Student Parse(String str) {
     String[] data = str.split(" ");
-    if(data.length != 2) 
-      return new Student("Parse Error", -1);
-    return new Student(data[0], Integer.parseInt(data[1]));
+    if(data.length != 3)
+      return new Student ("Parse Error", -2, "Parse Error");
+    return new Student (data[0] + " " +, data[1] + " " +, Integer.parseInt(data[2]) );
   }
 }
