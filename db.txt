@@ -1,26 +1,26 @@
-Krzysztof 20
-Janusz 40
-Krzysztof 20
-Janusz 40
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
-Krzysztof 20 1999-12-12
-Janusz 40 1980-01-01
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A
+Parse_Error -1 N/A

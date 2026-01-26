@@ -1,18 +1,52 @@
 import java.io.IOException;
+import java.util.Scanner;
 
-class Main {
-  public static void main(String[] args) {
-    try {
-      Service s = new Service();
-      s.addStudent(new Student("Krzysztof", 20, "1999-12-12"));
-      s.addStudent(new Student("Janusz", 40, "1980-01-01"));
+public class Main {
 
-      
-      for(Student current : s.getStudents()) {
-        System.out.println(current.ToString());
-      }
-    } catch (IOException e) {
+    public static void main(String[] args) {
 
+        Service service = new Service();
+        Scanner sc = new Scanner(System.in);
+
+        while (true) {
+            System.out.println("\n1. Dodaj studenta");
+            System.out.println("2. Wyświetl studentów");
+            System.out.println("3. Usuń studenta");
+            System.out.println("0. Wyjście");
+
+int choice = sc.nextInt();
+sc.nextLine();
+
+try {
+    switch (choice) {
+        case 1:
+            System.out.print("Imię i nazwisko: ");
+            String name = sc.nextLine();
+            System.out.print("Wiek: ");
+            int age = sc.nextInt();
+            sc.nextLine();
+            System.out.print("Data urodzenia: ");
+            String birth = sc.nextLine();
+
+            service.addStudent(new Student(name, age, birth));
+            break;
+
+        case 2:
+            for (Student s : service.getStudents()) {
+                System.out.println(s);
+            }
+            break;
+
+        case 3:
+            System.out.print("Podaj imię i nazwisko studenta do usunięcia: ");
+            String nameToRemove = sc.nextLine();
+            service.removeStudent(nameToRemove);
+            break;
+        case 0:
     }
-  }
+            } catch (IOException e) {
+            System.out.println("Błąd pliku!");
+    }
+}
+}
 }
