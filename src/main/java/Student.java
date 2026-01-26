@@ -27,19 +27,16 @@ public class Student {
     }
 
     public String toString() {
-        return name + " " + age + " " + birthDate;
+        return name + " " + Integer.toString(age) + " " + birthDate;
     }
 
     public static Student parse(String line) {
         String[] data = line.split(" ");
-        if (data.length != 4) {
+        if (data.length != 3) {
             return new Student("Parse_Error", -1, "N/A");
         }
 
         return new Student(
-                data[0] + " " + data[1],
-                Integer.parseInt(data[2]),
-                data[3]
-        );
+                data[0], Integer.parseInt(data[1]), data[2]);
     }
 }

@@ -12,7 +12,7 @@ public class Main {
             System.out.println("\n1. Dodaj studenta");
             System.out.println("2. Wyświetl studentów");
             System.out.println("3. Usuń studenta");
-            System.out.println("0. Wyjście");
+            System.out.println("0. Wyjście \n");
 
 int choice = sc.nextInt();
 sc.nextLine();
@@ -32,6 +32,8 @@ try {
             break;
 
         case 2:
+            System.out.println("Lista studentów:");
+            System.out.println("----------------");
             for (Student s : service.getStudents()) {
                 System.out.println(s);
             }
@@ -43,6 +45,8 @@ try {
             service.removeStudent(nameToRemove);
             break;
         case 0:
+            System.out.println("Koniec programu.");
+            System.exit(0);
     }
             } catch (IOException e) {
             System.out.println("Błąd pliku!");
